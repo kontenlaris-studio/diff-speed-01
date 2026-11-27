@@ -1,3 +1,15 @@
+<div align="center">
+
+<img src="assets/logo.png?v=1" width="280">
+
+**Faster drop-in for makefun-diff 1.0.0 — same patch, byte for byte, in less CPU time.**
+
+[![JavaScript](https://img.shields.io/badge/JavaScript-0A1931?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=FF7A00&color=0A1931)](https://github.com/kontenlaris-studio/diff-speed-01)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931)](LICENSE)
+[![By Kontenlaris Studio](https://img.shields.io/badge/By-Kontenlaris%20Studio-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931)](https://github.com/kontenlaris-studio)
+
+</div>
+
 # diff-speed-01
 
 [![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
